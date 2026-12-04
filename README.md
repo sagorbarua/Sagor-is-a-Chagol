@@ -1,2 +1,2 @@
-# Sagor is a Chagol
+# Sagor is a programmer
 
